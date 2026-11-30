@@ -17,8 +17,8 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="https://paprikkam9.github.io/swerve-project/#short-press-02-title"><img src="https://paprikkam9.github.io/swerve-project/assets/short-press-02.jpg" alt="Play Short Press. Swap on the left, Swerve on the right." width="420"></a></td>
-      <td align="center"><a href="https://paprikkam9.github.io/swerve-project/#continuous-01-title"><img src="https://paprikkam9.github.io/swerve-project/assets/continuous-01.jpg" alt="Play Continuous Updates. Swap on the left, Swerve on the right." width="420"></a></td>
+      <td align="center"><video src="https://github.com/user-attachments/assets/6da181e5-9a3e-4b4b-a227-6c8d893d7d1f" controls playsinline preload="none" width="420" poster="https://paprikkam9.github.io/swerve-project/assets/short-press-02.jpg" aria-label="Short press: Swap on the left, Swerve on the right"></video></td>
+      <td align="center"><video src="https://github.com/user-attachments/assets/3069a31a-26bd-4d0d-bf23-7ed738c9f26c" controls playsinline preload="none" width="420" poster="https://paprikkam9.github.io/swerve-project/assets/continuous-01.jpg" aria-label="Continuous updates: Swap on the left, Swerve on the right"></video></td>
     </tr>
     <tr>
       <td align="center"><img src="docs/demo-methods.svg" width="420" alt="Swap on the left, Swerve (Ours) on the right"></td>
@@ -49,6 +49,13 @@ This repository provides the **Swerve** inference code and tested adapters for *
 - **Reproducible evaluation.** We provide the [full evaluation protocol](docs/evaluation.md) and [benchmark inputs](docs/scenes.md), including the prompts, action sequences, update timings, and seeds for the 54-scene benchmark.
 
 ## Quick Start
+
+Clone the repository and enter its root directory:
+
+```sh
+git clone https://github.com/PaprikkaM9/Swerve.git
+cd Swerve
+```
 
 Try a forward-to-left-turn update on minWM. Follow the [minWM setup](docs/setup.md#minwm)
 for the model weights and environment, then run these commands from the repository root.
