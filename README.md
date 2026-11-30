@@ -2,14 +2,14 @@
 <p align="center">
   <strong>📄 Paper</strong> |
   <a href="https://paprikkam9.github.io/swerve-project/"><strong>🌐 Project Page</strong></a> |
-  <a href="#demos"><strong>🎥 Demo</strong></a> |
+  <a href="#-demos"><strong>🎥 Demo</strong></a> |
   <a href="docs/integration.md#hy-worldplay"><strong>🔌 HY-WorldPlay Support</strong></a> |
   <a href="docs/integration.md#minwm"><strong>🎮 minWM Support</strong></a> |
-  <a href="#evaluation-protocol"><strong>📊 Evaluation</strong></a><br>
+  <a href="#-evaluation-protocol"><strong>📊 Evaluation</strong></a><br>
   <a href="docs/integration.md#additional-backbones"><strong>🧩 Transfer Guide</strong> (ABot-World-0, Yume1.5, Matrix-Game 2.0 TempleRun, Hunyuan-GameCraft, Astronex)</a>
 </p>
 
-## Demos
+## 🎥 Demos
 
 <table>
   <thead>
@@ -31,7 +31,7 @@
   </tbody>
 </table>
 
-## Introduction
+## 🧭 Introduction
 
 Interactive video world models generate video one chunk at a time. Users can issue a command at any moment, so new inputs often arrive mid-chunk. By default, new commands take effect at the next chunk boundary. Because this chunk-wise approach applies one action per chunk, the model cannot follow finer-grained actions that last less than a chunk.
 
@@ -48,7 +48,7 @@ This repository provides the **Swerve** inference code and tested adapters for *
 - **Support across interactive video world models.** We provide runnable **Swerve** adapters for **minWM** and **HY-WorldPlay**, plus [integration guides](docs/integration.md#additional-backbones) for other backbones (**ABot-World-0**, **Yume1.5**, **Hunyuan-GameCraft**, …).
 - **Reproducible evaluation.** We provide the [full evaluation protocol](docs/evaluation.md) and [benchmark inputs](docs/scenes.md), including the prompts, action sequences, update timings, and seeds for the 54-scene benchmark.
 
-## Quick Start
+## 🚀 Quick Start
 
 Clone the repository and enter its root directory:
 
@@ -91,7 +91,7 @@ third_party/             # Attribution and license for reused ActionSplice code
 - Four-step samplers: [ABot-World-0](docs/integration.md#abot-world-0), [Yume1.5](docs/integration.md#yume15), [Matrix-Game 2.0 (TempleRun)](docs/integration.md#matrix-game-20-templerun).
 - Eight-step samplers: [Hunyuan-GameCraft](docs/integration.md#hunyuan-gamecraft), [Astronex](docs/integration.md#astronex-world).
 
-## Backbone Integrations
+## 🧩 Backbone Integrations
 
 | Backbone | Configuration | Available here |
 | --- | --- | --- |
@@ -107,7 +107,7 @@ The [setup guide](docs/setup.md) lists the upstream revisions, checkpoint files,
 and separate Linux/CUDA environments for minWM and HY-WorldPlay. Each adapter
 reuses its backbone's original sampler and decoder.
 
-## Apply Swerve to a World Model
+## 🔌 Apply Swerve to a World Model
 
 Use the [integration guide](docs/integration.md) to identify the hook in your
 sampling loop, preserve the initial noise and committed history, and resume at
@@ -116,7 +116,7 @@ samplers, model-specific action conditioning, frame masks, and repeated
 arrivals. The guide links to the exact implementation points in the released
 adapters.
 
-## Evaluation Protocol
+## 📊 Evaluation Protocol
 
 The [evaluation protocol](docs/evaluation.md) specifies matched inputs and
 history, the action receipt schedules, the baseline definitions, and the
@@ -126,18 +126,18 @@ contains the 54 formal scene prompts and also indexes
 [Scene provenance and downloads](docs/scenes.md) explains how to obtain the
 fixed HY inputs and the optional VBench-I2V images.
 
-## Citation
+## 📖 Citation
 
 The BibTeX entry will be available here when the paper is posted on arXiv.
 
-## Acknowledgements
+## 🤗 Acknowledgements
 
 Swerve builds on the open-source world models listed above. The released
 adapters use selected camera-conditioning and sampler helpers derived from
 ActionSplice. See [third-party attribution](third_party/ActionSplice.txt) for the
 source mapping and license.
 
-## License
+## 📄 License
 
 Original Swerve code is available under the [MIT License](LICENSE).
 The three files adapted from ActionSplice retain their [Apache-2.0 license](third_party/ActionSplice-LICENSE) and are listed in the [attribution notice](third_party/ActionSplice.txt).
