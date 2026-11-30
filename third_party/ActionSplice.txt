@@ -1,0 +1,16 @@
+Upstream: https://github.com/PardisTaghavi/ActionSplice
+Released implementation used in development: a74d57ca1a25bf7d96b59d695c98da1ed0d37b6c
+License: Apache License, Version 2.0 (see ActionSplice-LICENSE).
+
+The released files adapt the following helpers from our local integration
+of ActionSplice, whose source paths are listed below.
+
+- swerve/native/conditioning.py derives from src/cst/backends/conditioning.py.
+- swerve/native/hy_support.py derives from src/cst/backends/hyworld15.py
+  and src/cst/cli/_hyworld15_io.py.
+- swerve/native/minwm_support.py derives from src/cst/backends/minwm_wan.py
+  and src/cst/backends/minwm_cache.py.
+
+The adaptations cover camera conditioning, native caches, sampler helpers and
+model loading. Consult the upstream repository for the corrector training
+code, configurations and original attribution.

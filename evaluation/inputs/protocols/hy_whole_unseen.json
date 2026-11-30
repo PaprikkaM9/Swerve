@@ -1,0 +1,3274 @@
+{
+  "groups": [
+    {
+      "group_id": "ood-p120",
+      "evaluation_split": "OOD",
+      "prompt_index": 120,
+      "prompt": "A photorealistic first-person view moving through a rice terrace path with stone walls, irrigation channels, planted levels, wooden shelters, and mountain ridges.",
+      "scene_id": "p120",
+      "reference_image": "evaluation/inputs/images/actionsplice/p120.png",
+      "seed": 1120,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p121",
+      "evaluation_split": "OOD",
+      "prompt_index": 121,
+      "prompt": "A photorealistic first-person view moving through an olive grove with gnarled trees, stone terraces, dry grass, harvest crates, and a farmhouse in the distance.",
+      "scene_id": "p121",
+      "reference_image": "evaluation/inputs/images/actionsplice/p121.png",
+      "seed": 1121,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "s",
+        "s",
+        "s",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p122",
+      "evaluation_split": "OOD",
+      "prompt_index": 122,
+      "prompt": "A photorealistic first-person view moving through a dairy barn aisle with stall rails, feed lanes, ventilation fans, numbered gates, and daylight openings.",
+      "scene_id": "p122",
+      "reference_image": "evaluation/inputs/images/actionsplice/p122.png",
+      "seed": 1122,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p123",
+      "evaluation_split": "OOD",
+      "prompt_index": 123,
+      "prompt": "A photorealistic first-person view moving through an equestrian stable with wooden stalls, tack hooks, hay racks, rubber floors, and an open arena beyond.",
+      "scene_id": "p123",
+      "reference_image": "evaluation/inputs/images/actionsplice/p123.png",
+      "seed": 1123,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p124",
+      "evaluation_split": "OOD",
+      "prompt_index": 124,
+      "prompt": "A photorealistic first-person view moving through a mushroom farm corridor with stacked growing trays, misting pipes, insulated walls, gauges, and low work lights.",
+      "scene_id": "p124",
+      "reference_image": "evaluation/inputs/images/actionsplice/p124.png",
+      "seed": 1124,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p125",
+      "evaluation_split": "OOD",
+      "prompt_index": 125,
+      "prompt": "A photorealistic first-person view moving through a seed research greenhouse with experimental plots, labels, sensor poles, irrigation tubes, and glass roof panels.",
+      "scene_id": "p125",
+      "reference_image": "evaluation/inputs/images/actionsplice/p125.png",
+      "seed": 1125,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p126",
+      "evaluation_split": "OOD",
+      "prompt_index": 126,
+      "prompt": "A photorealistic first-person view moving through a geothermal plant with insulated pipes, valve stations, grated platforms, warning signs, and volcanic hills outside.",
+      "scene_id": "p126",
+      "reference_image": "evaluation/inputs/images/actionsplice/p126.png",
+      "seed": 1126,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p127",
+      "evaluation_split": "OOD",
+      "prompt_index": 127,
+      "prompt": "A photorealistic first-person view moving through a battery factory with enclosed production lines, yellow barriers, control cabinets, inspection stations, and clean floors.",
+      "scene_id": "p127",
+      "reference_image": "evaluation/inputs/images/actionsplice/p127.png",
+      "seed": 1127,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "s",
+        "s",
+        "s",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p128",
+      "evaluation_split": "OOD",
+      "prompt_index": 128,
+      "prompt": "A photorealistic first-person view moving through a recycling facility with sorting conveyors, colored bins, safety fencing, signs, and steel roof structures.",
+      "scene_id": "p128",
+      "reference_image": "evaluation/inputs/images/actionsplice/p128.png",
+      "seed": 1128,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p129",
+      "evaluation_split": "OOD",
+      "prompt_index": 129,
+      "prompt": "A photorealistic first-person view moving through a water-treatment gallery with filter tanks, blue pipes, valve wheels, grated walkways, and labeled instruments.",
+      "scene_id": "p129",
+      "reference_image": "evaluation/inputs/images/actionsplice/p129.png",
+      "seed": 1129,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p130",
+      "evaluation_split": "OOD",
+      "prompt_index": 130,
+      "prompt": "A photorealistic first-person view moving through a telecommunications exchange with equipment racks, patch panels, cable ladders, status lamps, and anti-static flooring.",
+      "scene_id": "p130",
+      "reference_image": "evaluation/inputs/images/actionsplice/p130.png",
+      "seed": 1130,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p131",
+      "evaluation_split": "OOD",
+      "prompt_index": 131,
+      "prompt": "A photorealistic first-person view moving through a satellite assembly cleanroom with white panels, equipment carts, suspended utilities, marked zones, and bright diffuse light.",
+      "scene_id": "p131",
+      "reference_image": "evaluation/inputs/images/actionsplice/p131.png",
+      "seed": 1131,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p132",
+      "evaluation_split": "OOD",
+      "prompt_index": 132,
+      "prompt": "A photorealistic first-person view moving through a rocket integration hall with service platforms, structural frames, tool stations, floor rails, and a tall bay ceiling.",
+      "scene_id": "p132",
+      "reference_image": "evaluation/inputs/images/actionsplice/p132.png",
+      "seed": 1132,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p133",
+      "evaluation_split": "OOD",
+      "prompt_index": 133,
+      "prompt": "A photorealistic first-person view moving through an Antarctic research station corridor with insulated doors, gear racks, floor mats, labeled rooms, and small exterior windows.",
+      "scene_id": "p133",
+      "reference_image": "evaluation/inputs/images/actionsplice/p133.png",
+      "seed": 1133,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "s",
+        "s",
+        "s",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p134",
+      "evaluation_split": "OOD",
+      "prompt_index": 134,
+      "prompt": "A photorealistic first-person view moving through an Arctic field laboratory with instrument cases, sample freezers, workbenches, cable runs, and snow visible through windows.",
+      "scene_id": "p134",
+      "reference_image": "evaluation/inputs/images/actionsplice/p134.png",
+      "seed": 1134,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p135",
+      "evaluation_split": "OOD",
+      "prompt_index": 135,
+      "prompt": "A photorealistic first-person view moving through a deep-sea submersible hangar with lifting frames, pressure vessels, tool carts, wet-deck markings, and ship bulkheads.",
+      "scene_id": "p135",
+      "reference_image": "evaluation/inputs/images/actionsplice/p135.png",
+      "seed": 1135,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p136",
+      "evaluation_split": "OOD",
+      "prompt_index": 136,
+      "prompt": "A photorealistic first-person view moving through a marine aquarium service tunnel with large tanks, filtration pipes, access ladders, instrument panels, and blue ambient light.",
+      "scene_id": "p136",
+      "reference_image": "evaluation/inputs/images/actionsplice/p136.png",
+      "seed": 1136,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p137",
+      "evaluation_split": "OOD",
+      "prompt_index": 137,
+      "prompt": "A photorealistic first-person view moving through a wave-energy test facility with hydraulic rigs, sensor cables, safety rails, control cabinets, and a long water basin.",
+      "scene_id": "p137",
+      "reference_image": "evaluation/inputs/images/actionsplice/p137.png",
+      "seed": 1137,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p138",
+      "evaluation_split": "OOD",
+      "prompt_index": 138,
+      "prompt": "A photorealistic first-person view moving through an offshore platform module with grated decks, pipe racks, safety signs, yellow rails, and ocean visible between structures.",
+      "scene_id": "p138",
+      "reference_image": "evaluation/inputs/images/actionsplice/p138.png",
+      "seed": 1138,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p139",
+      "evaluation_split": "OOD",
+      "prompt_index": 139,
+      "prompt": "A photorealistic first-person view moving through a high-speed rail maintenance center with train cars, inspection platforms, floor tracks, tool stations, and overhead power lines.",
+      "scene_id": "p139",
+      "reference_image": "evaluation/inputs/images/actionsplice/p139.png",
+      "seed": 1139,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "s",
+        "s",
+        "s",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p140",
+      "evaluation_split": "OOD",
+      "prompt_index": 140,
+      "prompt": "A photorealistic first-person view moving through an autonomous vehicle test garage with sensor targets, parked prototypes, calibration grids, workstations, and lane markings.",
+      "scene_id": "p140",
+      "reference_image": "evaluation/inputs/images/actionsplice/p140.png",
+      "seed": 1140,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p141",
+      "evaluation_split": "OOD",
+      "prompt_index": 141,
+      "prompt": "A photorealistic first-person view moving through a drone research hangar with landing pads, netted test zones, equipment benches, charging racks, and ceiling markers.",
+      "scene_id": "p141",
+      "reference_image": "evaluation/inputs/images/actionsplice/p141.png",
+      "seed": 1141,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p142",
+      "evaluation_split": "OOD",
+      "prompt_index": 142,
+      "prompt": "A photorealistic first-person view moving through a futuristic hospital atrium with curved balconies, digital signs, indoor trees, glass elevators, and diffuse daylight.",
+      "scene_id": "p142",
+      "reference_image": "evaluation/inputs/images/actionsplice/p142.png",
+      "seed": 1142,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p143",
+      "evaluation_split": "OOD",
+      "prompt_index": 143,
+      "prompt": "A photorealistic first-person view moving through a lunar greenhouse with hydroponic rows, nutrient pipes, equipment lockers, pressure windows, and grey terrain outside.",
+      "scene_id": "p143",
+      "reference_image": "evaluation/inputs/images/actionsplice/p143.png",
+      "seed": 1143,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p144",
+      "evaluation_split": "OOD",
+      "prompt_index": 144,
+      "prompt": "A photorealistic first-person view moving through a Mars rover garage with parked rovers, maintenance gantries, tool cabinets, airlock doors, and red dust beyond.",
+      "scene_id": "p144",
+      "reference_image": "evaluation/inputs/images/actionsplice/p144.png",
+      "seed": 1144,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p145",
+      "evaluation_split": "OOD",
+      "prompt_index": 145,
+      "prompt": "A photorealistic first-person view moving through an orbital greenhouse module with plant racks, handrails, grow lights, circular hatches, and Earth visible through a viewport.",
+      "scene_id": "p145",
+      "reference_image": "evaluation/inputs/images/actionsplice/p145.png",
+      "seed": 1145,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "s",
+        "s",
+        "s",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p146",
+      "evaluation_split": "OOD",
+      "prompt_index": 146,
+      "prompt": "A photorealistic first-person view moving through an asteroid mining habitat with reinforced corridors, ore containers, utility pipes, warning stripes, and machinery alcoves.",
+      "scene_id": "p146",
+      "reference_image": "evaluation/inputs/images/actionsplice/p146.png",
+      "seed": 1146,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p147",
+      "evaluation_split": "OOD",
+      "prompt_index": 147,
+      "prompt": "A photorealistic first-person view moving through a fusion research hall with magnetic-coil structures, diagnostic racks, cable trays, safety barriers, and overhead cranes.",
+      "scene_id": "p147",
+      "reference_image": "evaluation/inputs/images/actionsplice/p147.png",
+      "seed": 1147,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p148",
+      "evaluation_split": "OOD",
+      "prompt_index": 148,
+      "prompt": "A photorealistic first-person view moving through a quantum-computing laboratory with cryogenic vessels, optical tables, cable looms, control racks, and clean white walls.",
+      "scene_id": "p148",
+      "reference_image": "evaluation/inputs/images/actionsplice/p148.png",
+      "seed": 1148,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p149",
+      "evaluation_split": "OOD",
+      "prompt_index": 149,
+      "prompt": "A photorealistic first-person view moving through a futuristic archive with robotic shelving, illuminated floor guides, glass partitions, catalog terminals, and high ceilings.",
+      "scene_id": "p149",
+      "reference_image": "evaluation/inputs/images/actionsplice/p149.png",
+      "seed": 1149,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2
+    },
+    {
+      "group_id": "ood-p156",
+      "evaluation_split": "OOD",
+      "prompt_index": 156,
+      "prompt": "A photorealistic first-person view moving through a heritage railway platform, with yellow safety markings, cast iron lamps, brick station walls, wooden benches, and empty tracks.",
+      "scene_id": "p156",
+      "reference_image": "evaluation/inputs/images/additional/p156.png",
+      "seed": 910156,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p157",
+      "evaluation_split": "OOD",
+      "prompt_index": 157,
+      "prompt": "A photorealistic first-person view moving through a lavender farm service path, with parallel flower rows, irrigation pipes, a stone shed, wooden crates, and distant hills.",
+      "scene_id": "p157",
+      "reference_image": "evaluation/inputs/images/additional/p157.png",
+      "seed": 910157,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "s",
+        "s",
+        "s",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p158",
+      "evaluation_split": "OOD",
+      "prompt_index": 158,
+      "prompt": "A photorealistic first-person view moving through a hillside cemetery avenue, with old carved headstones, low hedges, mature cypress trees, stone gravel, and a chapel.",
+      "scene_id": "p158",
+      "reference_image": "evaluation/inputs/images/additional/p158.png",
+      "seed": 910158,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p159",
+      "evaluation_split": "OOD",
+      "prompt_index": 159,
+      "prompt": "A photorealistic first-person view moving through a mountain cable car station forecourt, with metal railings, concrete paving, timber ticket booths, signboards, and pine-covered slopes.",
+      "scene_id": "p159",
+      "reference_image": "evaluation/inputs/images/additional/p159.png",
+      "seed": 910159,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p160",
+      "evaluation_split": "OOD",
+      "prompt_index": 160,
+      "prompt": "A photorealistic first-person view moving through a municipal allotment garden path, with raised vegetable beds, wire fences, watering cans, compost bins, and small sheds.",
+      "scene_id": "p160",
+      "reference_image": "evaluation/inputs/images/additional/p160.png",
+      "seed": 910160,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p161",
+      "evaluation_split": "OOD",
+      "prompt_index": 161,
+      "prompt": "A photorealistic first-person view moving through a lakeside rowing club jetty, with weathered boards, boat racks, timber posts, calm water, and a modest boathouse.",
+      "scene_id": "p161",
+      "reference_image": "evaluation/inputs/images/additional/p161.png",
+      "seed": 910161,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p162",
+      "evaluation_split": "OOD",
+      "prompt_index": 162,
+      "prompt": "A photorealistic first-person view moving through a limestone quarry visitor trail, with rough rock faces, rusted rails, gravel switchbacks, wooden safety barriers, and scrub plants.",
+      "scene_id": "p162",
+      "reference_image": "evaluation/inputs/images/additional/p162.png",
+      "seed": 910162,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p163",
+      "evaluation_split": "OOD",
+      "prompt_index": 163,
+      "prompt": "A photorealistic first-person view moving through a traditional covered bridge entrance, with timber trusses, stone abutments, worn paving, river reeds, and clustered village houses.",
+      "scene_id": "p163",
+      "reference_image": "evaluation/inputs/images/additional/p163.png",
+      "seed": 910163,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "s",
+        "s",
+        "s",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p164",
+      "evaluation_split": "OOD",
+      "prompt_index": 164,
+      "prompt": "A photorealistic first-person view moving through a shaded amphitheater walkway, with curved stone seating, handrails, mosaic paving, tall plane trees, and an empty stage.",
+      "scene_id": "p164",
+      "reference_image": "evaluation/inputs/images/additional/p164.png",
+      "seed": 910164,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p165",
+      "evaluation_split": "OOD",
+      "prompt_index": 165,
+      "prompt": "A photorealistic first-person view moving through a hillside observatory terrace, with white domes, low stone walls, instrument housings, dark paving, and a broad valley view.",
+      "scene_id": "p165",
+      "reference_image": "evaluation/inputs/images/additional/p165.png",
+      "seed": 910165,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p166",
+      "evaluation_split": "OOD",
+      "prompt_index": 166,
+      "prompt": "A photorealistic first-person view moving through a quiet tram maintenance depot aisle, with steel tracks, inspection walkways, hanging cables, brick sheds, and parked service carts.",
+      "scene_id": "p166",
+      "reference_image": "evaluation/inputs/images/additional/p166.png",
+      "seed": 910166,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p167",
+      "evaluation_split": "OOD",
+      "prompt_index": 167,
+      "prompt": "A photorealistic first-person view moving through a salt marsh boardwalk, with pale wooden railings, winding tidal channels, tall reeds, small interpretation signs, and distant dunes.",
+      "scene_id": "p167",
+      "reference_image": "evaluation/inputs/images/additional/p167.png",
+      "seed": 910167,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p174",
+      "evaluation_split": "OOD",
+      "prompt_index": 174,
+      "prompt": "A photorealistic first-person view moving through a conservatory potting room, with terracotta pots, sacks of soil, timber counters, glazed roof panels, and gardening tools.",
+      "scene_id": "p174",
+      "reference_image": "evaluation/inputs/images/additional/p174.png",
+      "seed": 910174,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p175",
+      "evaluation_split": "OOD",
+      "prompt_index": 175,
+      "prompt": "A photorealistic first-person view moving through a marine navigation museum gallery, with brass instruments, chart tables, glass display cases, dark wood panels, and narrow windows.",
+      "scene_id": "p175",
+      "reference_image": "evaluation/inputs/images/additional/p175.png",
+      "seed": 910175,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "s",
+        "s",
+        "s",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p176",
+      "evaluation_split": "OOD",
+      "prompt_index": 176,
+      "prompt": "A photorealistic first-person view moving through an empty covered produce auction hall, with numbered timber bays, weighing scales, metal shutters, high rafters, and concrete lanes.",
+      "scene_id": "p176",
+      "reference_image": "evaluation/inputs/images/additional/p176.png",
+      "seed": 910176,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p177",
+      "evaluation_split": "OOD",
+      "prompt_index": 177,
+      "prompt": "A photorealistic first-person view moving through a mountain refuge dining room, with long wooden tables, stacked chairs, stone walls, hiking shelves, and a broad picture window.",
+      "scene_id": "p177",
+      "reference_image": "evaluation/inputs/images/additional/p177.png",
+      "seed": 910177,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p178",
+      "evaluation_split": "OOD",
+      "prompt_index": 178,
+      "prompt": "A photorealistic first-person view moving through a ceramic kiln room, with brick furnaces, drying shelves, metal trolleys, ventilation pipes, and dusty tiled flooring.",
+      "scene_id": "p178",
+      "reference_image": "evaluation/inputs/images/additional/p178.png",
+      "seed": 910178,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p179",
+      "evaluation_split": "OOD",
+      "prompt_index": 179,
+      "prompt": "A photorealistic first-person view moving through a former water pumping station gallery, with large green machines, iron stairways, pressure gauges, brick arches, and gridded flooring.",
+      "scene_id": "p179",
+      "reference_image": "evaluation/inputs/images/additional/p179.png",
+      "seed": 910179,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p180",
+      "evaluation_split": "OOD",
+      "prompt_index": 180,
+      "prompt": "A photorealistic first-person view moving through an empty musical instrument repair workshop, with wooden benches, open instrument cases, wall racks, small lamps, and parquet flooring.",
+      "scene_id": "p180",
+      "reference_image": "evaluation/inputs/images/additional/p180.png",
+      "seed": 910180,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p181",
+      "evaluation_split": "OOD",
+      "prompt_index": 181,
+      "prompt": "A photorealistic first-person view moving through a regional geology museum corridor, with glass mineral cabinets, labeled stone specimens, brick pillars, skylights, and terrazzo flooring.",
+      "scene_id": "p181",
+      "reference_image": "evaluation/inputs/images/additional/p181.png",
+      "seed": 910181,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "s",
+        "s",
+        "s",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l",
+        "l"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l"
+        ],
+        "8": [
+          "s",
+          "s",
+          "s",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l",
+          "l"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p182",
+      "evaluation_split": "OOD",
+      "prompt_index": 182,
+      "prompt": "A photorealistic first-person view moving through a quiet municipal archive reading room, with rolling book carts, long oak desks, green reading lamps, shelves, and tall side windows.",
+      "scene_id": "p182",
+      "reference_image": "evaluation/inputs/images/additional/p182.png",
+      "seed": 910182,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a",
+          "a"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p183",
+      "evaluation_split": "OOD",
+      "prompt_index": 183,
+      "prompt": "A photorealistic first-person view moving through a vintage camera repair shop interior, with lens display cases, metal parts drawers, work stools, task lights, and tiled flooring.",
+      "scene_id": "p183",
+      "reference_image": "evaluation/inputs/images/additional/p183.png",
+      "seed": 910183,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "w",
+        "w",
+        "w",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d",
+        "d"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d"
+        ],
+        "8": [
+          "w",
+          "w",
+          "w",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d",
+          "d"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p184",
+      "evaluation_split": "OOD",
+      "prompt_index": 184,
+      "prompt": "A photorealistic first-person view moving through an indoor railway signal museum, with mechanical levers, control panels, glass partitions, painted steel posts, and wooden flooring.",
+      "scene_id": "p184",
+      "reference_image": "evaluation/inputs/images/additional/p184.png",
+      "seed": 910184,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i",
+          "i"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    },
+    {
+      "group_id": "ood-p185",
+      "evaluation_split": "OOD",
+      "prompt_index": 185,
+      "prompt": "A photorealistic first-person view moving through a small scientific glassblowing studio, with workbenches, glass tubing racks, ventilation hoods, tool cabinets, and pale concrete flooring.",
+      "scene_id": "p185",
+      "reference_image": "evaluation/inputs/images/additional/p185.png",
+      "seed": 910185,
+      "num_latent_frames": 12,
+      "chunk_size": 4,
+      "denoising_steps": 4,
+      "requested_commands": [
+        "j",
+        "j",
+        "j",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k",
+        "k"
+      ],
+      "stale_commands_by_event": {
+        "4": [
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k"
+        ],
+        "8": [
+          "j",
+          "j",
+          "j",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k",
+          "k"
+        ]
+      },
+      "event_pose_indices": [
+        4
+      ],
+      "receipt_step": 2,
+      "methods": [
+        "full_rollback",
+        "wait",
+        "swap",
+        "partial_rollback",
+        "renoising",
+        "swerve"
+      ]
+    }
+  ]
+}

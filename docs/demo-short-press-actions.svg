@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="34">
+  <style>
+    text { fill: #25292e; font: 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .compact { display: none; }
+    @media (max-width: 398px) { .full { display: none; } .compact { display: inline; font-size: 28px; } }
+    @media (prefers-color-scheme: dark) { text { fill: #f0f6fc; } }
+  </style>
+  <g text-anchor="middle">
+    <text class="full" x="50%" y="73%">Backward → Turn left → Backward</text>
+    <text class="compact" x="50%" y="73%">Back › Turn L › Back</text>
+  </g>
+</svg>
