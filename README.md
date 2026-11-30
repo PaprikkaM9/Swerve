@@ -129,3 +129,9 @@ Swerve builds on the open-source world models listed above. The released
 adapters use selected camera-conditioning and sampler helpers derived from
 ActionSplice. See [third-party attribution](third_party/ActionSplice.txt) for the
 source mapping and license.
+
+## License
+
+Original Swerve code is available under the [MIT License](LICENSE).
+The three files adapted from ActionSplice retain their [Apache-2.0 license](third_party/ActionSplice-LICENSE) and are listed in the [attribution notice](third_party/ActionSplice.txt).
+Upstream models and third-party evaluation assets are subject to their respective terms.
