@@ -36,7 +36,7 @@ respective upstream projects.
 
 The code archive contains the prompts and event schedules. minWM uses these
 directly with the camera trajectories in the schedules. For exact HY-WorldPlay
-evaluation inputs, extract the companion [`Swerve-HY-fixed-inputs.zip`](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2FPaprikkaM9%2FSwerve%2Fedit%2Fmain%2Fdocs%2Fscenes.md) into the
+evaluation inputs, extract the companion [Swerve-HY-fixed-inputs.zip](https://github.com/PaprikkaM9/Swerve/releases/download/v1.0.0/Swerve-HY-fixed-inputs.zip) into the
 repository root. It restores the 54 formal initial images and the development
 image used for the example and timing warm-up.
 
