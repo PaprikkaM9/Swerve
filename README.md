@@ -1,12 +1,17 @@
 <h1 align="center">Swerve, Don’t Wait: In-Flight Action Response for Interactive World Models</h1>
 <p align="center">
-  <strong>📄 Paper</strong> |
+  <a href="https://arxiv.org/abs/2611.40351"><strong>📄 Paper</strong></a> |
   <a href="https://paprikkam9.github.io/swerve-project/"><strong>🌐 Project Page</strong></a> |
-  <a href="#-demos"><strong>🎥 Demo</strong></a> |
+  <a href="#user-content--demos"><strong>🎥 Demo</strong></a> |
   <a href="docs/integration.md#hy-worldplay"><strong>🔌 HY-WorldPlay Support</strong></a> |
   <a href="docs/integration.md#minwm"><strong>🎮 minWM Support</strong></a> |
-  <a href="#-evaluation-protocol"><strong>📊 Evaluation</strong></a><br>
+  <a href="#user-content--evaluation-protocol"><strong>📊 Evaluation</strong></a><br>
   <a href="docs/integration.md#additional-backbones"><strong>🧩 Transfer Guide</strong> (ABot-World-0, Yume1.5, Matrix-Game 2.0 TempleRun, Hunyuan-GameCraft, Astronex)</a>
+</p>
+
+<p align="center">
+  <a href="https://arxiv.org/abs/2611.40351"><img src="https://img.shields.io/badge/arXiv-2611.40351-b31b1b?logo=arxiv" alt="arXiv 2611.40351"></a> &ensp;
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License"></a>
 </p>
 
 ## 🎥 Demos
@@ -128,7 +133,17 @@ fixed HY inputs and the optional VBench-I2V images.
 
 ## 📖 Citation
 
-The BibTeX entry will be available here when the paper is posted on arXiv.
+```bibtex
+@misc{duan2026swervedontwaitinflight,
+      title={Swerve, Don't Wait: In-Flight Action Response for Interactive World Models},
+      author={Moxu Duan and Mengfei Gu and Jingwen Fu and Yuwang Wang},
+      year={2026},
+      eprint={2611.40351},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.40351},
+}
+```
 
 ## 🤗 Acknowledgements
 
